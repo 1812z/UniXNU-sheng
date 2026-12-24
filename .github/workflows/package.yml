@@ -84,7 +84,7 @@ jobs:
             fi
           }
           UNIXNU_REF=$(resolve_ref "UniXNU/UniXNU" "$INPUT_UNIXNU_REF")
-          NATIVEMETAL_REF=$(resolve_ref "UniXNU/NativeMetal" "")
+          NATIVEMETAL_REF=$(resolve_ref "UniXNU/NativeMetal" "24d15979cf470f90b312c2c5db42f41a80638e0b")
           EFFECTIVE_PAGE="$PAGE_INPUT"
           case "$OS_INPUT" in
             macos)
